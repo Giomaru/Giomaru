@@ -1,8 +1,8 @@
-<h1 align="center">Giomar Ramírez</h1>
+<h1 align="center">Giomar Ramirez</h1>
 <h3 align="center">Desarrollador de software · Web e IA aplicada · Lima, Perú</h3>
 
 <p align="center">
-  <img src="assets/banner.jpg" alt="Giomar Ramírez — Desarrollo web, tecnología y diseño digital. Fundador de WebFons y Novatilink" width="100%">
+  <img src="assets/banner.jpg" alt="Giomar Ramirez — Desarrollo web, tecnología y diseño digital. Fundador de WebFons y Novatilink" width="100%">
 </p>
 
 <p align="center">
