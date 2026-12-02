@@ -14,7 +14,7 @@
 ## Sobre mí
 
 - 🎓 Egresado de **Computación e Informática** en CIBERTEC.
-- 🚀 Fundador de **[WebFons](https://webfons.com)** y **[Novatilink](https://novatilink.com)**, dos estudios donde diseño y desarrollo webs, tiendas online y paneles de citas para negocios reales.
+- 🚀 Fundador de **[WebFons](https://webfons.com)** y **[Novatilink](https://novatilink.com)**, dos estudios donde diseño y desarrollo sitios web, tiendas online y paneles de citas para negocios reales.
 - 🤖 Construyo aplicaciones con **IA**: combino modelos de machine learning con LLMs como Claude, y uso Claude y ChatGPT a diario para diseñar, revisar y desplegar código.
 - 🎨 Me fijo en los detalles: diseño adaptable a celular, rendimiento y una buena experiencia de usuario.
 - 💼 Abierto a oportunidades como desarrollador **web, backend o de integración de IA** (presencial, híbrido o remoto).
