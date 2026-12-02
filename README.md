@@ -25,11 +25,10 @@
 |---|---|---|
 | 💬 **[Vaivén](https://github.com/Giomaru/Vaiven)** · [🔗 Demo](https://vaiven.giomaru.workers.dev) | Mensajería instantánea 1 a 1 en tiempo real: solicitudes, contactos con apodo, bloqueos, "escribiendo…", vistos, estado en línea, galerías de imágenes con recorte y filtro de malas palabras. | React · TypeScript · Supabase (RLS, Realtime, Edge Functions) · Cloudflare Workers |
 | 🛡️ **[Centinela](https://github.com/Giomaru/ai-fraud-spam-classifier)** | Detecta si un mensaje es fraude, spam o legítimo y explica por qué. Un modelo propio responde en milisegundos y Claude resuelve los casos dudosos. | Python · FastAPI · scikit-learn · Claude API · PostgreSQL · Docker |
-| 🩺 **[Policlínico Alteviora](https://github.com/Giomaru/Alteviora)** | Web y sistema de citas para un policlínico: reservas en 3 pasos, reprogramación y panel de recepción. | Node.js · SQLite · HTML/CSS/JS · IA para imágenes |
-| 🌲 **[Greenpine Place](https://github.com/Giomaru/Greenpineplace)** | Web de locales para eventos con galería, solicitudes y panel privado que evita reservas cruzadas. | Node.js · HTML/CSS/JS · Seguridad (scrypt, cookies HttpOnly) |
+| 🩺 **[Policlínico Alteviora](https://github.com/Giomaru/Alteviora)** · [🔗 Demo](https://alteviora.giomaru.workers.dev) | Web y sistema de citas para un policlínico: reservas en 3 pasos, reprogramación y panel de recepción. | Node.js · SQLite · Cloudflare Workers (Durable Objects) · HTML/CSS/JS |
+| 🌲 **[Greenpine Place](https://github.com/Giomaru/Greenpineplace)** · [🔗 Demo](https://greenpineplace.giomaru.workers.dev) | Web de locales para eventos con galería, solicitudes y panel privado que evita reservas cruzadas. | Node.js · Cloudflare Workers · HTML/CSS/JS · Seguridad (scrypt, cookies HttpOnly) |
 | 🍷 **[Licorería Big Bang](https://github.com/Giomaru/LicoreriaBB)** | Tienda online con catálogo, carrito, ventas con delivery, panel de administración y reportes. | Java · JSP · MySQL · Docker |
-| 🍗 **[Pollería Brasas y Sazón](https://github.com/Giomaru/PolleriaBS)** | Carta digital, pedidos, gestión de productos y reporte de ventas por fechas. | Java · JSP · MySQL · Docker |
-| 🍽️ **[La Carta API](https://github.com/Giomaru/LaCartaWebAPI)** | API pública que une dos fuentes de recetas en un solo contrato, con caché y documentación OpenAPI. | Next.js · TypeScript · Vitest |
+| 🍽️ **[La Carta API](https://github.com/Giomaru/LaCartaWebAPI)** · [🔗 Demo](https://la-carta-web-api.vercel.app) | API pública que une dos fuentes de recetas en un solo contrato, con caché y documentación OpenAPI. Búsqueda por ingrediente, favoritos y ruleta del menú. | Next.js · TypeScript · Vercel · Vitest |
 
 ## Tecnologías
 
