@@ -1,4 +1,4 @@
-<h1 align="center">Hola 👋, soy Giomar Ramírez</h1>
+<h1 align="center">Giomar Ramírez</h1>
 <h3 align="center">Desarrollador de software · Web e IA aplicada · Lima, Perú</h3>
 
 <p align="center">
