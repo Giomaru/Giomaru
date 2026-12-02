@@ -15,7 +15,7 @@
 
 - 🎓 Egresado de **Computación e Informática** en CIBERTEC.
 - 🚀 Fundador de **[WebFons](https://webfons.com)** y **[Novatilink](https://novatilink.com)**, dos estudios donde diseño y desarrollo webs, tiendas online y paneles de citas para negocios reales.
-- 🤖 Construyo aplicaciones con **IA**: combino modelos de machine learning con LLMs como Claude, y uso IA a diario para diseñar, revisar y desplegar código.
+- 🤖 Construyo aplicaciones con **IA**: combino modelos de machine learning con LLMs como Claude, y uso Claude y ChatGPT a diario para diseñar, revisar y desplegar código.
 - 🎨 Me fijo en los detalles: diseño adaptable a celular, rendimiento y una buena experiencia de usuario.
 - 💼 Abierto a oportunidades como desarrollador **web, backend o de integración de IA** (presencial, híbrido o remoto).
 
@@ -43,7 +43,7 @@
 </p>
 
 <p><b>Herramientas</b><br>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT"> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
 </p>
 
 ---
